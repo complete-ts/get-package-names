@@ -25,12 +25,12 @@
     "@actions/core": "3.0.1"
   },
   "devDependencies": {
-    "@types/node": "26.4.0",
-    "complete-cli": "1.5.31",
-    "complete-lint": "5.25.2",
-    "complete-node": "18.0.0",
+    "@types/node": "26.6.11",
+    "complete-cli": "1.5.35",
+    "complete-lint": "5.28.7",
+    "complete-node": "18.1.2",
     "esbuild": "0.28.2",
-    "tsx": "4.23.12",
+    "tsx": "4.23.15",
     "typescript": "6.0.3"
   }
 }
