@@ -15,10 +15,10 @@
   "author": "Zamiell",
   "type": "commonjs",
   "scripts": {
-    "build": "tsx ./scripts/build.mts",
-    "lint": "tsx ./scripts/lint.mts",
+    "build": "bun ./scripts/build.mts",
+    "lint": "bun ./scripts/lint.mts",
     "publish": "complete-cli publish",
-    "start": "tsx ./src/main.ts",
+    "start": "bun ./src/main.ts",
     "update": "complete-cli update"
   },
   "dependencies": {
@@ -30,7 +30,6 @@
     "complete-lint": "5.28.7",
     "complete-node": "18.1.2",
     "esbuild": "0.28.2",
-    "tsx": "4.23.15",
     "typescript": "6.0.3"
   }
 }
