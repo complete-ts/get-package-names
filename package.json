@@ -26,8 +26,8 @@
   },
   "devDependencies": {
     "@types/node": "26.6.11",
-    "complete-cli": "1.5.35",
-    "complete-lint": "5.28.7",
+    "complete-cli": "1.5.36",
+    "complete-lint": "5.28.8",
     "complete-node": "18.1.2",
     "esbuild": "0.28.2",
     "typescript": "6.0.3"
